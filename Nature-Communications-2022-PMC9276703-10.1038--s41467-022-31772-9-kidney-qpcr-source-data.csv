@@ -1,0 +1,743 @@
+sheet,row,column,cell,published
+LDH (% lysed),1,Co,A2,14.6948383
+LDH (% lysed),1,Vehicle,B2,12.3073474
+LDH (% lysed),1,Erlo 0.6µM,C2,9.44908367
+LDH (% lysed),1,Erlo 1.3µM,D2,19.9742196
+LDH (% lysed),1,Erlo 2.5µM,E2,24.1102954
+LDH (% lysed),1,Erlo 5µM,F2,23.7067758
+LDH (% lysed),1,Crizo 0.6µM,G2,18.4610211
+LDH (% lysed),1,Crizo 1.3µM,H2,17.0823292
+LDH (% lysed),1,Crizo 2.5µM,I2,18.4273945
+LDH (% lysed),1,Crizo 5µM,J2,20.6803789
+LDH (% lysed),1,Erastin 5µM,K2,90.6910273
+LDH (% lysed),1,Erastin 10µM,L2,86.2859385
+LDH (% lysed),2,Co,A3,13.1480132
+LDH (% lysed),2,Vehicle,B3,10.7605223
+LDH (% lysed),2,Erlo 0.6µM,C3,8.37303144
+LDH (% lysed),2,Erlo 1.3µM,D3,20.1423527
+LDH (% lysed),2,Erlo 2.5µM,E3,21.6555512
+LDH (% lysed),2,Erlo 5µM,F3,21.9918175
+LDH (% lysed),2,Crizo 0.6µM,G3,16.8133161
+LDH (% lysed),2,Crizo 1.3µM,H3,17.5194754
+LDH (% lysed),2,Crizo 2.5µM,I3,20.6131256
+LDH (% lysed),2,Crizo 5µM,J3,22.5970969
+LDH (% lysed),2,Erastin 5µM,K3,90.7246539
+LDH (% lysed),2,Erastin 10µM,L3,86.420445
+LDH (% lysed),3,Co,A4,11.7356947
+LDH (% lysed),3,Vehicle,B4,12.4082273
+LDH (% lysed),3,Erlo 0.6µM,C4,18.6964076
+LDH (% lysed),3,Erlo 1.3µM,D4,21.9918175
+LDH (% lysed),3,Erlo 2.5µM,E4,22.7316034
+LDH (% lysed),3,Erlo 5µM,F4,25.5898672
+LDH (% lysed),3,Crizo 0.6µM,G4,14.4930785
+LDH (% lysed),3,Crizo 1.3µM,H4,16.914196
+LDH (% lysed),3,Crizo 2.5µM,I4,18.4946478
+LDH (% lysed),3,Crizo 5µM,J4,19.1335538
+LDH (% lysed),3,Erastin 5µM,K4,78.551813
+LDH (% lysed),3,Erastin 10µM,L4,83.5621812
+LDH (% lysed),4,Co,A5,12.4418539
+LDH (% lysed),4,Vehicle,B5,9.54996357
+LDH (% lysed),4,Erlo 0.6µM,C5,17.4185955
+LDH (% lysed),4,Erlo 1.3µM,D5,21.6219246
+LDH (% lysed),4,Erlo 2.5µM,E5,21.2520316
+LDH (% lysed),4,Erlo 5µM,F5,25.5562405
+LDH (% lysed),4,Crizo 0.6µM,G5,16.1407835
+LDH (% lysed),4,Crizo 1.3µM,H5,17.0487026
+LDH (% lysed),4,Crizo 2.5µM,I5,20.2432326
+LDH (% lysed),4,Crizo 5µM,J5,23.3368828
+LDH (% lysed),4,Erastin 5µM,K5,76.3997086
+LDH (% lysed),4,Erastin 10µM,L5,80.8720507
+LDH (% lysed),5,Co,A6,13.5179062
+LDH (% lysed),5,Vehicle,B6,10.6596424
+LDH (% lysed),5,Erlo 0.6µM,C6,14.997478
+LDH (% lysed),5,Erlo 1.3µM,D6,20.9493919
+LDH (% lysed),5,Erlo 2.5µM,E6,23.0006165
+LDH (% lysed),5,Erlo 5µM,F6,21.9918175
+LDH (% lysed),5,Crizo 0.6µM,G6,17.5194754
+LDH (% lysed),5,Crizo 1.3µM,H6,16.914196
+LDH (% lysed),5,Crizo 2.5µM,I6,18.3937679
+LDH (% lysed),5,Crizo 5µM,J6,20.0750995
+LDH (% lysed),5,Erastin 5µM,K6,84.8399933
+LDH (% lysed),5,Erastin 10µM,L6,77.6775206
+LDH (% lysed),6,Co,A7,14.358572
+LDH (% lysed),6,Vehicle,B7,12.6436137
+LDH (% lysed),6,Erlo 0.6µM,C7,18.0238749
+LDH (% lysed),6,Erlo 1.3µM,D7,20.6131256
+LDH (% lysed),6,Erlo 2.5µM,E7,33.929272
+LDH (% lysed),6,Erlo 5µM,F7,25.8252536
+LDH (% lysed),6,Crizo 0.6µM,G7,15.5355041
+LDH (% lysed),6,Crizo 1.3µM,H7,15.9390237
+LDH (% lysed),6,Crizo 2.5µM,I7,19.4025668
+LDH (% lysed),6,Crizo 5µM,J7,20.8148854
+LDH (% lysed),6,Erastin 5µM,K7,78.1819201
+LDH (% lysed),6,Erastin 10µM,L7,77.912907
+LDH (% lysed),7,Erastin 5µM,K8,78.2491733
+LDH (% lysed),7,Erastin 10µM,L8,80.5357843
+LDH (% lysed),8,Erastin 5µM,K9,75.7271759
+LDH (% lysed),8,Erastin 10µM,L9,75.4581629
+LDH (% lysed),9,Erastin 5µM,K10,65.20204
+LDH (% lysed),9,Erastin 10µM,L10,76.4669618
+LDH (% lysed),10,Erastin 5µM,K11,66.210839
+LDH (% lysed),10,Erastin 10µM,L11,72.4990192
+LDH (% lysed),11,Erastin 5µM,K12,62.4446562
+LDH (% lysed),11,Erastin 10µM,L12,70.0442751
+LDH (% lysed),12,Erastin 5µM,K13,69.3044892
+LDH (% lysed),12,Erastin 10µM,L13,87.1266043
+Cytotox (x-fold),1,Co,A2,3.00924214
+Cytotox (x-fold),1,Vehicle,B2,0.97759674
+Cytotox (x-fold),1,Erlo 0.6µM,C2,1.58192927
+Cytotox (x-fold),1,Erlo 1.3µM,D2,1.64191816
+Cytotox (x-fold),1,Erlo 2.5µM,E2,2.04406591
+Cytotox (x-fold),1,Erlo 5µM,F2,2.0818367
+Cytotox (x-fold),1,Crizo 0.6µM,G2,1.94630624
+Cytotox (x-fold),1,Crizo 1.3µM,H2,2.29957415
+Cytotox (x-fold),1,Crizo 2.5µM,I2,2.83503055
+Cytotox (x-fold),1,Crizo 5µM,J2,3.15052768
+Cytotox (x-fold),1,Erastin 5µM,K2,1.49972227
+Cytotox (x-fold),1,Erastin 10µM,L2,2.98611368
+Cytotox (x-fold),2,Co,A3,0.97981855
+Cytotox (x-fold),2,Vehicle,B3,0.97981855
+Cytotox (x-fold),2,Erlo 0.6µM,C3,1.23310498
+Cytotox (x-fold),2,Erlo 1.3µM,D3,2.24847251
+Cytotox (x-fold),2,Erlo 2.5µM,E3,2.54175153
+Cytotox (x-fold),2,Erlo 5µM,F3,2.22847621
+Cytotox (x-fold),2,Crizo 0.6µM,G3,2.55508239
+Cytotox (x-fold),2,Crizo 1.3µM,H3,2.2884651
+Cytotox (x-fold),2,Crizo 2.5µM,I3,2.93945566
+Cytotox (x-fold),2,Crizo 5µM,J3,3.38381781
+Cytotox (x-fold),2,Erastin 5µM,K3,2.34845399
+Cytotox (x-fold),2,Erastin 10µM,L3,4.32586558
+Cytotox (x-fold),3,Co,A4,0.88872431
+Cytotox (x-fold),3,Vehicle,B4,1.16422885
+Cytotox (x-fold),3,Erlo 0.6µM,C4,1.7930013
+Cytotox (x-fold),3,Erlo 1.3µM,D4,2.19514905
+Cytotox (x-fold),3,Erlo 2.5µM,E4,2.39066839
+Cytotox (x-fold),3,Erlo 5µM,F4,2.73282725
+Cytotox (x-fold),3,Crizo 0.6µM,G4,1.74189965
+Cytotox (x-fold),3,Crizo 1.3µM,H4,2.57063507
+Cytotox (x-fold),3,Crizo 2.5µM,I4,2.97056101
+Cytotox (x-fold),3,Crizo 5µM,J4,3.51046103
+Cytotox (x-fold),3,Erastin 5µM,K4,2.61507128
+Cytotox (x-fold),3,Erastin 10µM,L4,4.26365488
+Cytotox (x-fold),4,Co,A5,1.0731346
+Cytotox (x-fold),4,Vehicle,B5,0.91538604
+Cytotox (x-fold),4,Erlo 0.6µM,C5,1.95519348
+Cytotox (x-fold),4,Erlo 1.3µM,D5,2.22181078
+Cytotox (x-fold),4,Erlo 2.5µM,E5,2.43510461
+Cytotox (x-fold),4,Erlo 5µM,F5,2.7839289
+Cytotox (x-fold),4,Crizo 0.6µM,G5,1.90631365
+Cytotox (x-fold),4,Crizo 1.3µM,H5,2.60174042
+Cytotox (x-fold),4,Crizo 2.5µM,I5,2.54175153
+Cytotox (x-fold),4,Crizo 5µM,J5,4.91464544
+Cytotox (x-fold),4,Erastin 5µM,K5,2.48176264
+Cytotox (x-fold),4,Erastin 10µM,L5,4.45028698
+Cytotox (x-fold),5,Co,A6,1.01314571
+Cytotox (x-fold),5,Vehicle,B6,0.9487132
+Cytotox (x-fold),5,Erlo 0.6µM,C6,1.46861692
+Cytotox (x-fold),5,Erlo 1.3µM,D6,2.43510461
+Cytotox (x-fold),5,Erlo 2.5µM,E6,2.31957045
+Cytotox (x-fold),5,Erlo 5µM,F6,2.32623588
+Cytotox (x-fold),5,Crizo 0.6µM,G6,1.78189224
+Cytotox (x-fold),5,Crizo 1.3µM,H6,2.41510831
+Cytotox (x-fold),5,Crizo 2.5µM,I6,2.67728198
+Cytotox (x-fold),5,Crizo 5µM,J6,2.95500833
+Cytotox (x-fold),5,Erastin 5µM,K6,2.49287169
+Cytotox (x-fold),5,Erastin 10µM,L6,4.3303092
+Cytotox (x-fold),6,Co,A7,1.09535271
+Cytotox (x-fold),6,Vehicle,B7,1.05980374
+Cytotox (x-fold),6,Erlo 0.6µM,C7,2.44399185
+Cytotox (x-fold),6,Erlo 1.3µM,D7,2.90835031
+Cytotox (x-fold),6,Erlo 2.5µM,E7,3.64599148
+Cytotox (x-fold),6,Erlo 5µM,F7,2.87724495
+Cytotox (x-fold),6,Crizo 0.6µM,G7,1.29087206
+Cytotox (x-fold),6,Crizo 1.3µM,H7,1.39529717
+Cytotox (x-fold),6,Crizo 2.5µM,I7,1.7530087
+Cytotox (x-fold),6,Crizo 5µM,J7,2.42399556
+Cytotox (x-fold),6,Erastin 5µM,K7,2.81281244
+Cytotox (x-fold),6,Erastin 10µM,L7,4.05480467
+Cytotox (x-fold),7,Erastin 5µM,K8,3.10831328
+Cytotox (x-fold),7,Erastin 10µM,L8,4.91686725
+Cytotox (x-fold),8,Erastin 5µM,K9,2.79503796
+Cytotox (x-fold),8,Erastin 10µM,L9,4.7635623
+Cytotox (x-fold),9,Erastin 5µM,K10,2.95056471
+Cytotox (x-fold),9,Erastin 10µM,L10,5.02129235
+Cytotox (x-fold),10,Erastin 5µM,K11,3.77041289
+Cytotox (x-fold),10,Erastin 10µM,L11,5.54786151
+Cytotox (x-fold),11,Erastin 5µM,K12,2.63728939
+Cytotox (x-fold),11,Erastin 10µM,L12,4.32808739
+Cytotox (x-fold),12,Erastin 5µM,K13,2.64839844
+Cytotox (x-fold),12,Erastin 10µM,L13,3.76819108
+Viability (%),1,Co,A2,92.9494712
+Viability (%),1,Vehicle,B2,109.400705
+Viability (%),1,Erlo 0.6µM,C2,78.9659224
+Viability (%),1,Erlo 1.3µM,D2,64.9823737
+Viability (%),1,Erlo 2.5µM,E2,63.3372503
+Viability (%),1,Erlo 5µM,F2,61.8096357
+Viability (%),1,Crizo 0.6µM,G2,106.93302
+Viability (%),1,Crizo 1.3µM,H2,97.8848414
+Viability (%),1,Crizo 2.5µM,I2,90.0117509
+Viability (%),1,Crizo 5µM,J2,80.0235018
+Viability (%),1,Erastin 5µM,K2,10.2232667
+Viability (%),1,Erastin 10µM,L2,15.1586369
+Viability (%),2,Co,A3,99.8824912
+Viability (%),2,Vehicle,B3,98.4723854
+Viability (%),2,Erlo 0.6µM,C3,66.7450059
+Viability (%),2,Erlo 1.3µM,D3,68.6251469
+Viability (%),2,Erlo 2.5µM,E3,68.6251469
+Viability (%),2,Erlo 5µM,F3,63.6897767
+Viability (%),2,Crizo 0.6µM,G3,79.6709753
+Viability (%),2,Crizo 1.3µM,H3,97.7673325
+Viability (%),2,Crizo 2.5µM,I3,83.4312573
+Viability (%),2,Crizo 5µM,J3,67.920094
+Viability (%),2,Erastin 5µM,K3,12.4559342
+Viability (%),2,Erastin 10µM,L3,18.8014101
+Viability (%),3,Co,A4,93.1844888
+Viability (%),3,Vehicle,B4,115.041128
+Viability (%),3,Erlo 0.6µM,C4,64.7473561
+Viability (%),3,Erlo 1.3µM,D4,65.6874266
+Viability (%),3,Erlo 2.5µM,E4,65.0998825
+Viability (%),3,Erlo 5µM,F4,70.9753231
+Viability (%),3,Crizo 0.6µM,G4,105.522914
+Viability (%),3,Crizo 1.3µM,H4,96.3572268
+Viability (%),3,Crizo 2.5µM,I4,86.0164512
+Viability (%),3,Crizo 5µM,J4,82.9612221
+Viability (%),3,Erastin 5µM,K4,13.2784959
+Viability (%),3,Erastin 10µM,L4,18.8014101
+Viability (%),4,Co,A5,80.9635723
+Viability (%),4,Vehicle,B5,100.705053
+Viability (%),4,Erlo 0.6µM,C5,70.3877791
+Viability (%),4,Erlo 1.3µM,D5,63.3372503
+Viability (%),4,Erlo 2.5µM,E5,66.1574618
+Viability (%),4,Erlo 5µM,F5,74.9706228
+Viability (%),4,Crizo 0.6µM,G5,96.7097532
+Viability (%),4,Crizo 1.3µM,H5,94.8296122
+Viability (%),4,Crizo 2.5µM,I5,84.6063455
+Viability (%),4,Crizo 5µM,J5,57.3443008
+Viability (%),4,Erastin 5µM,K5,13.7485311
+Viability (%),4,Erastin 10µM,L5,19.8589894
+Viability (%),5,Co,A6,103.172738
+Viability (%),5,Vehicle,B6,100.705053
+Viability (%),5,Erlo 0.6µM,C6,54.0540541
+Viability (%),5,Erlo 1.3µM,D6,67.6850764
+Viability (%),5,Erlo 2.5µM,E6,50.5287897
+Viability (%),5,Erlo 5µM,F6,54.7591069
+Viability (%),5,Crizo 0.6µM,G6,74.9706228
+Viability (%),5,Crizo 1.3µM,H6,88.8366627
+Viability (%),5,Crizo 2.5µM,I6,70.3877791
+Viability (%),5,Crizo 5µM,J6,57.4618096
+Viability (%),5,Erastin 5µM,K6,13.1609871
+Viability (%),5,Erastin 10µM,L6,20.9165687
+Viability (%),6,Co,A7,98.7074031
+Viability (%),6,Vehicle,B7,106.815511
+Viability (%),6,Erlo 0.6µM,C7,78.8484136
+Viability (%),6,Erlo 1.3µM,D7,76.3807286
+Viability (%),6,Erlo 2.5µM,E7,71.9153937
+Viability (%),6,Erlo 5µM,F7,74.7356052
+Viability (%),6,Crizo 0.6µM,G7,109.165687
+Viability (%),6,Crizo 1.3µM,H7,88.8366627
+Viability (%),6,Crizo 2.5µM,I7,89.5417156
+Viability (%),6,Crizo 5µM,J7,80.0235018
+Viability (%),6,Erastin 5µM,K7,13.86604
+Viability (%),6,Erastin 10µM,L7,19.1539365
+Viability (%),7,Erastin 5µM,K8,15.2761457
+Viability (%),7,Erastin 10µM,L8,21.6216216
+Viability (%),8,Erastin 5µM,K9,14.2185664
+Viability (%),8,Erastin 10µM,L9,22.5616921
+Viability (%),9,Erastin 5µM,K10,16.333725
+Viability (%),9,Erastin 10µM,L10,20.9165687
+Viability (%),10,Erastin 5µM,K11,17.7438308
+Viability (%),10,Erastin 10µM,L11,25.8519389
+Viability (%),11,Erastin 5µM,K12,13.7485311
+Viability (%),11,Erastin 10µM,L12,20.4465335
+Viability (%),12,Erastin 5µM,K13,15.2761457
+Viability (%),12,Erastin 10µM,L13,17.9788484
+Slc7a11 (x-fold),1,Co,A2,2.00873893
+Slc7a11 (x-fold),1,Erlo,B2,3.183002
+Slc7a11 (x-fold),1,Crizo,C2,0.8771143
+Slc7a11 (x-fold),1,Eras,D2,75.87792
+Slc7a11 (x-fold),2,Co,A3,0.50572349
+Slc7a11 (x-fold),2,Erlo,B3,2.367338
+Slc7a11 (x-fold),2,Crizo,C3,1.2289266
+Slc7a11 (x-fold),2,Eras,D3,75.18771
+Slc7a11 (x-fold),3,Co,A4,0.52429681
+Slc7a11 (x-fold),3,Erlo,B4,2.735833
+Slc7a11 (x-fold),3,Crizo,C4,4.3798828
+Slc7a11 (x-fold),3,Eras,D4,76.53557
+Slc7a11 (x-fold),4,Co,A5,2.02612093
+Slc7a11 (x-fold),4,Erlo,B5,3.702612
+Slc7a11 (x-fold),4,Crizo,C5,0.6349469
+Slc7a11 (x-fold),4,Eras,D5,75.43852
+Slc7a11 (x-fold),5,Co,A6,0.87770253
+Slc7a11 (x-fold),5,Erlo,B6,1.77693
+Slc7a11 (x-fold),5,Crizo,C6,1.9663846
+Slc7a11 (x-fold),5,Eras,D6,76.36992
+Slc7a11 (x-fold),6,Co,A7,0.05741731
+Slc7a11 (x-fold),6,Erlo,B7,4.362634
+Slc7a11 (x-fold),6,Crizo,C7,1.7301692
+Slc7a11 (x-fold),6,Eras,D7,76.86476
+Slc7a11 (x-fold),7,Erlo,B8,2.159482
+Slc7a11 (x-fold),7,Crizo,C8,0.1699355
+Slc7a11 (x-fold),7,Eras,D8,75.44561
+Slc7a11 (x-fold),8,Erlo,B9,3.566331
+Slc7a11 (x-fold),8,Crizo,C9,1.506193
+Slc7a11 (x-fold),9,Erlo,B10,5.515236
+Slc7a11 (x-fold),9,Crizo,C10,3.7807212
+Slc7a11 (x-fold),10,Erlo,B11,3.82973
+Slc7a11 (x-fold),10,Crizo,C11,2.2906663
+Slc7a11 (x-fold),11,Erlo,B12,1.890872
+Slc7a11 (x-fold),11,Crizo,C12,1.6750594
+Acsl4 (x-fold),1,Co,A2,1.0477626
+Acsl4 (x-fold),1,Erlo,B2,1.2320396
+Acsl4 (x-fold),1,Crizo,C2,1.837629
+Acsl4 (x-fold),1,Eras,D2,4.026861
+Acsl4 (x-fold),2,Co,A3,0.7868667
+Acsl4 (x-fold),2,Erlo,B3,1.4106808
+Acsl4 (x-fold),2,Crizo,C3,1.783644
+Acsl4 (x-fold),2,Eras,D3,4.332083
+Acsl4 (x-fold),3,Co,A4,0.9121806
+Acsl4 (x-fold),3,Erlo,B4,0.9822103
+Acsl4 (x-fold),3,Crizo,C4,1.840654
+Acsl4 (x-fold),3,Eras,D4,4.405493
+Acsl4 (x-fold),4,Co,A5,0.8678187
+Acsl4 (x-fold),4,Erlo,B5,1.244667
+Acsl4 (x-fold),4,Crizo,C5,1.7567
+Acsl4 (x-fold),4,Eras,D5,4.439425
+Acsl4 (x-fold),5,Co,A6,1.8333312
+Acsl4 (x-fold),5,Erlo,B6,1.2423019
+Acsl4 (x-fold),5,Crizo,C6,1.748273
+Acsl4 (x-fold),5,Eras,D6,4.198515
+Acsl4 (x-fold),6,Co,A7,0.5520402
+Acsl4 (x-fold),6,Erlo,B7,1.187042
+Acsl4 (x-fold),6,Crizo,C7,1.928061
+Acsl4 (x-fold),6,Eras,D7,4.035656
+Acsl4 (x-fold),7,Erlo,B8,1.0174598
+Acsl4 (x-fold),7,Crizo,C8,1.781956
+Acsl4 (x-fold),7,Eras,D8,4.661967
+Acsl4 (x-fold),8,Erlo,B9,1.129908
+Acsl4 (x-fold),8,Crizo,C9,1.810518
+Acsl4 (x-fold),9,Erlo,B10,1.1095488
+Acsl4 (x-fold),9,Crizo,C10,1.824032
+Acsl4 (x-fold),10,Erlo,B11,1.2162364
+Acsl4 (x-fold),10,Crizo,C11,1.779283
+Acsl4 (x-fold),11,Erlo,B12,1.0979054
+Acsl4 (x-fold),11,Crizo,C12,1.819251
+Hmox1 (x-fold),1,Co,A2,0.9126775
+Hmox1 (x-fold),1,Erlo,B2,3.967383
+Hmox1 (x-fold),1,Crizo,C2,0.6697953
+Hmox1 (x-fold),1,Eras,D2,78.53776
+Hmox1 (x-fold),2,Co,A3,0.7482686
+Hmox1 (x-fold),2,Erlo,B3,3.508049
+Hmox1 (x-fold),2,Crizo,C3,3.6550175
+Hmox1 (x-fold),2,Eras,D3,78.55967
+Hmox1 (x-fold),3,Co,A4,0.9488095
+Hmox1 (x-fold),3,Erlo,B4,3.769624
+Hmox1 (x-fold),3,Crizo,C4,2.8731422
+Hmox1 (x-fold),3,Eras,D4,78.7337
+Hmox1 (x-fold),4,Co,A5,0.9612721
+Hmox1 (x-fold),4,Erlo,B5,3.572039
+Hmox1 (x-fold),4,Crizo,C5,1.4816064
+Hmox1 (x-fold),4,Eras,D5,78.42594
+Hmox1 (x-fold),5,Co,A6,1.3778525
+Hmox1 (x-fold),5,Erlo,B6,3.725696
+Hmox1 (x-fold),5,Crizo,C6,2.1946279
+Hmox1 (x-fold),5,Eras,D6,78.34208
+Hmox1 (x-fold),6,Co,A7,1.0511198
+Hmox1 (x-fold),6,Erlo,B7,3.362894
+Hmox1 (x-fold),6,Crizo,C7,1.3500042
+Hmox1 (x-fold),6,Eras,D7,78.81172
+Hmox1 (x-fold),7,Erlo,B8,3.210641
+Hmox1 (x-fold),7,Crizo,C8,1.2953972
+Hmox1 (x-fold),7,Eras,D8,78.43912
+Hmox1 (x-fold),8,Erlo,B9,4.422984
+Hmox1 (x-fold),8,Crizo,C9,1.0198736
+Hmox1 (x-fold),9,Erlo,B10,3.911184
+Hmox1 (x-fold),9,Crizo,C10,1.1909848
+Hmox1 (x-fold),10,Erlo,B11,3.232458
+Hmox1 (x-fold),10,Crizo,C11,3.1717221
+Hmox1 (x-fold),11,Erlo,B12,3.467048
+Hmox1 (x-fold),11,Crizo,C12,1.6678289
+Gpx4 (x-fold),1,Co,A2,0.6096109
+Gpx4 (x-fold),1,Erlo,B2,1.7671205
+Gpx4 (x-fold),1,Crizo,C2,0.7431601
+Gpx4 (x-fold),1,Eras,D2,0.4912672
+Gpx4 (x-fold),2,Co,A3,0.7375795
+Gpx4 (x-fold),2,Erlo,B3,0.2928649
+Gpx4 (x-fold),2,Crizo,C3,2.2108597
+Gpx4 (x-fold),2,Eras,D3,0.6906829
+Gpx4 (x-fold),3,Co,A4,1.430654
+Gpx4 (x-fold),3,Erlo,B4,0.7867456
+Gpx4 (x-fold),3,Crizo,C4,1.5649403
+Gpx4 (x-fold),3,Eras,D4,0.6217072
+Gpx4 (x-fold),4,Co,A5,0.8540753
+Gpx4 (x-fold),4,Erlo,B5,0.9927604
+Gpx4 (x-fold),4,Crizo,C5,1.2376024
+Gpx4 (x-fold),4,Eras,D5,0.5615531
+Gpx4 (x-fold),5,Co,A6,0.8768484
+Gpx4 (x-fold),5,Erlo,B6,2.4189837
+Gpx4 (x-fold),5,Crizo,C6,1.7051194
+Gpx4 (x-fold),5,Eras,D6,0.6607792
+Gpx4 (x-fold),6,Co,A7,1.4912318
+Gpx4 (x-fold),6,Erlo,B7,1.6807632
+Gpx4 (x-fold),6,Crizo,C7,1.2606079
+Gpx4 (x-fold),6,Eras,D7,0.6593626
+Gpx4 (x-fold),7,Erlo,B8,1.7157474
+Gpx4 (x-fold),7,Crizo,C8,1.4240552
+Gpx4 (x-fold),7,Eras,D8,0.6546478
+Gpx4 (x-fold),8,Erlo,B9,1.4679661
+Gpx4 (x-fold),8,Crizo,C9,1.4811861
+Gpx4 (x-fold),9,Erlo,B10,0.8986501
+Gpx4 (x-fold),9,Crizo,C10,0.8971512
+Gpx4 (x-fold),10,Erlo,B11,2.8997299
+Gpx4 (x-fold),10,Crizo,C11,2.2859129
+Gpx4 (x-fold),11,Erlo,B12,1.7986681
+Gpx4 (x-fold),11,Crizo,C12,1.9094046
+Nlrp3 (x-fold),1,Co,A2,1.51782549
+Nlrp3 (x-fold),1,Erlo,B2,4.13931
+Nlrp3 (x-fold),1,Crizo,C2,4.0604179
+Nlrp3 (x-fold),1,Eras,D2,2.274978
+Nlrp3 (x-fold),2,Co,A3,0.28595496
+Nlrp3 (x-fold),2,Erlo,B3,2.906169
+Nlrp3 (x-fold),2,Crizo,C3,7.2277366
+Nlrp3 (x-fold),2,Eras,D3,2.194912
+Nlrp3 (x-fold),3,Co,A4,2.037157
+Nlrp3 (x-fold),3,Erlo,B4,6.911015
+Nlrp3 (x-fold),3,Crizo,C4,3.6499925
+Nlrp3 (x-fold),3,Eras,D4,4.264135
+Nlrp3 (x-fold),4,Co,A5,1.62585186
+Nlrp3 (x-fold),4,Erlo,B5,5.790387
+Nlrp3 (x-fold),4,Crizo,C5,7.5595504
+Nlrp3 (x-fold),4,Eras,D5,4.481814
+Nlrp3 (x-fold),5,Co,A6,0.51497582
+Nlrp3 (x-fold),5,Erlo,B6,3.072092
+Nlrp3 (x-fold),5,Crizo,C6,0.6812458
+Nlrp3 (x-fold),5,Eras,D6,3.887211
+Nlrp3 (x-fold),6,Co,A7,0.01823486
+Nlrp3 (x-fold),6,Erlo,B7,3.911955
+Nlrp3 (x-fold),6,Crizo,C7,5.4684809
+Nlrp3 (x-fold),6,Eras,D7,5.195052
+Nlrp3 (x-fold),7,Erlo,B8,3.837592
+Nlrp3 (x-fold),7,Crizo,C8,4.4345451
+Nlrp3 (x-fold),7,Eras,D8,6.891898
+Nlrp3 (x-fold),8,Erlo,B9,5.291293
+Nlrp3 (x-fold),8,Crizo,C9,4.6411873
+Nlrp3 (x-fold),9,Erlo,B10,4.284547
+Nlrp3 (x-fold),9,Crizo,C10,5.0085224
+Nlrp3 (x-fold),10,Erlo,B11,4.677163
+Nlrp3 (x-fold),10,Crizo,C11,3.0294139
+Nlrp3 (x-fold),11,Erlo,B12,4.348476
+Nlrp3 (x-fold),11,Crizo,C12,3.4089072
+Gsdmd (x-fold),1,Co,A2,0.823137
+Gsdmd (x-fold),1,Erlo,B2,9.157536
+Gsdmd (x-fold),1,Crizo,C2,7.081875
+Gsdmd (x-fold),1,Eras,D2,2.614938
+Gsdmd (x-fold),2,Co,A3,1.285919
+Gsdmd (x-fold),2,Erlo,B3,7.439024
+Gsdmd (x-fold),2,Crizo,C3,6.94888
+Gsdmd (x-fold),2,Eras,D3,3.019621
+Gsdmd (x-fold),3,Co,A4,1.0449927
+Gsdmd (x-fold),3,Erlo,B4,9.945095
+Gsdmd (x-fold),3,Crizo,C4,6.837887
+Gsdmd (x-fold),3,Eras,D4,3.708458
+Gsdmd (x-fold),4,Co,A5,0.9967425
+Gsdmd (x-fold),4,Erlo,B5,12.473561
+Gsdmd (x-fold),4,Crizo,C5,7.564448
+Gsdmd (x-fold),4,Eras,D5,3.257198
+Gsdmd (x-fold),5,Co,A6,0.7077336
+Gsdmd (x-fold),5,Erlo,B6,9.565364
+Gsdmd (x-fold),5,Crizo,C6,6.886665
+Gsdmd (x-fold),5,Eras,D6,3.070762
+Gsdmd (x-fold),6,Co,A7,1.1414751
+Gsdmd (x-fold),6,Erlo,B7,11.86825
+Gsdmd (x-fold),6,Crizo,C7,7.177421
+Gsdmd (x-fold),6,Eras,D7,2.860034
+Gsdmd (x-fold),7,Erlo,B8,7.536446
+Gsdmd (x-fold),7,Crizo,C8,7.326622
+Gsdmd (x-fold),7,Eras,D8,2.118988
+Gsdmd (x-fold),8,Erlo,B9,10.576937
+Gsdmd (x-fold),8,Crizo,C9,8.662915
+Gsdmd (x-fold),9,Erlo,B10,11.695905
+Gsdmd (x-fold),9,Crizo,C10,7.07472
+Gsdmd (x-fold),10,Erlo,B11,11.271153
+Gsdmd (x-fold),10,Crizo,C11,7.639371
+Gsdmd (x-fold),11,Erlo,B12,10.890728
+Gsdmd (x-fold),11,Crizo,C12,7.539195
+Il18 (x-fold),1,Co,A2,0.5990599
+Il18 (x-fold),1,Erlo,B2,4.628503
+Il18 (x-fold),1,Crizo,C2,3.222421
+Il18 (x-fold),1,Eras,D2,0.7604799
+Il18 (x-fold),2,Co,A3,0.7304871
+Il18 (x-fold),2,Erlo,B3,3.86189
+Il18 (x-fold),2,Crizo,C3,5.76843
+Il18 (x-fold),2,Eras,D3,2.1848782
+Il18 (x-fold),3,Co,A4,1.4422933
+Il18 (x-fold),3,Erlo,B4,4.118708
+Il18 (x-fold),3,Crizo,C4,4.647958
+Il18 (x-fold),3,Eras,D4,1.6921939
+Il18 (x-fold),4,Co,A5,0.8501314
+Il18 (x-fold),4,Erlo,B5,4.225835
+Il18 (x-fold),4,Crizo,C5,4.080127
+Il18 (x-fold),4,Eras,D5,1.2625222
+Il18 (x-fold),5,Co,A6,0.87352
+Il18 (x-fold),5,Erlo,B6,4.967472
+Il18 (x-fold),5,Crizo,C6,4.891126
+Il18 (x-fold),5,Eras,D6,1.9712801
+Il18 (x-fold),6,Co,A7,1.5045083
+Il18 (x-fold),6,Erlo,B7,4.583597
+Il18 (x-fold),6,Crizo,C7,4.120034
+Il18 (x-fold),6,Eras,D7,1.9611613
+Il18 (x-fold),7,Erlo,B8,4.601789
+Il18 (x-fold),7,Crizo,C8,4.403565
+Il18 (x-fold),7,Eras,D8,1.9274845
+Il18 (x-fold),8,Erlo,B9,4.472942
+Il18 (x-fold),8,Crizo,C9,4.50267
+Il18 (x-fold),9,Erlo,B10,4.176898
+Il18 (x-fold),9,Crizo,C10,3.489548
+Il18 (x-fold),10,Erlo,B11,5.21746
+Il18 (x-fold),10,Crizo,C11,5.898624
+Il18 (x-fold),11,Erlo,B12,4.644907
+Il18 (x-fold),11,Crizo,C12,5.245498
+Il1b (x-fold),1,Co,A2,0.0
+Il1b (x-fold),1,Erlo,B2,44.22684
+Il1b (x-fold),1,Crizo,C2,40.52534
+Il1b (x-fold),1,Eras,D2,14.40795
+Il1b (x-fold),2,Co,A3,0.0
+Il1b (x-fold),2,Erlo,B3,40.90486
+Il1b (x-fold),2,Crizo,C3,43.67041
+Il1b (x-fold),2,Eras,D3,15.43351
+Il1b (x-fold),3,Co,A4,5.0383731
+Il1b (x-fold),3,Erlo,B4,42.01773
+Il1b (x-fold),3,Crizo,C4,42.2863
+Il1b (x-fold),3,Eras,D4,15.07878
+Il1b (x-fold),4,Co,A5,0.2629525
+Il1b (x-fold),4,Erlo,B5,42.48195
+Il1b (x-fold),4,Crizo,C5,41.58486
+Il1b (x-fold),4,Eras,D5,14.76942
+Il1b (x-fold),5,Co,A6,1.0633768
+Il1b (x-fold),5,Erlo,B6,45.69571
+Il1b (x-fold),5,Crizo,C6,42.58668
+Il1b (x-fold),5,Eras,D6,15.27972
+Il1b (x-fold),6,Co,A7,1.8869257
+Il1b (x-fold),6,Erlo,B7,44.03225
+Il1b (x-fold),6,Crizo,C7,41.63416
+Il1b (x-fold),6,Eras,D7,15.27244
+Il1b (x-fold),7,Erlo,B8,44.11108
+Il1b (x-fold),7,Crizo,C8,41.9844
+Il1b (x-fold),7,Eras,D8,15.24819
+Il1b (x-fold),8,Erlo,B9,43.55275
+Il1b (x-fold),8,Crizo,C9,42.10683
+Il1b (x-fold),9,Erlo,B10,42.26989
+Il1b (x-fold),9,Crizo,C10,40.85532
+Il1b (x-fold),10,Erlo,B11,46.77899
+Il1b (x-fold),10,Crizo,C11,43.83124
+Il1b (x-fold),11,Erlo,B12,44.29793
+Il1b (x-fold),11,Crizo,C12,43.02444
+Bak (x-fold),1,Co,A2,0.3193094
+Bak (x-fold),1,Erlo,B2,3.08281329
+Bak (x-fold),1,Crizo,C2,3.1163041
+Bak (x-fold),1,Eras,D2,0.0
+Bak (x-fold),2,Co,A3,1.3913662
+Bak (x-fold),2,Erlo,B3,4.53337265
+Bak (x-fold),2,Crizo,C3,1.6688638
+Bak (x-fold),2,Eras,D3,0.362246
+Bak (x-fold),3,Co,A4,-0.599033
+Bak (x-fold),3,Erlo,B4,1.24328006
+Bak (x-fold),3,Crizo,C4,0.7593147
+Bak (x-fold),3,Eras,D4,0.369999
+Bak (x-fold),4,Co,A5,1.8195957
+Bak (x-fold),4,Erlo,B5,1.02326945
+Bak (x-fold),4,Crizo,C5,1.2615139
+Bak (x-fold),4,Eras,D5,0.67565
+Bak (x-fold),5,Co,A6,1.972401
+Bak (x-fold),5,Erlo,B6,-2.44246177
+Bak (x-fold),5,Crizo,C6,2.0925716
+Bak (x-fold),5,Eras,D6,1.029237
+Bak (x-fold),6,Co,A7,1.0963606
+Bak (x-fold),6,Erlo,B7,1.33151126
+Bak (x-fold),6,Crizo,C7,1.470441
+Bak (x-fold),6,Eras,D7,1.580008
+Bak (x-fold),7,Erlo,B8,-0.03578566
+Bak (x-fold),7,Crizo,C8,1.3358557
+Bak (x-fold),7,Eras,D8,2.88142159
+Bak (x-fold),8,Erlo,B9,-0.85504935
+Bak (x-fold),8,Crizo,C9,1.4933344
+Bak (x-fold),9,Erlo,B10,0.76266701
+Bak (x-fold),9,Crizo,C10,1.8072048
+Bak (x-fold),10,Erlo,B11,3.19676758
+Bak (x-fold),10,Crizo,C11,2.8967658
+Bak (x-fold),11,Erlo,B12,-2.9303845
+Bak (x-fold),11,Crizo,C12,1.6778301
+Bax (x-fold),1,Co,A2,0.5779578
+Bax (x-fold),1,Erlo,B2,1.4089879
+Bax (x-fold),1,Crizo,C2,0.0
+Bax (x-fold),1,Eras,D2,0.4094526
+Bax (x-fold),2,Co,A3,0.7163022
+Bax (x-fold),2,Erlo,B3,-2.5223603
+Bax (x-fold),2,Crizo,C3,0.202927
+Bax (x-fold),2,Eras,D3,2.3466343
+Bax (x-fold),3,Co,A4,1.4655719
+Bax (x-fold),3,Erlo,B4,-1.2053451
+Bax (x-fold),3,Crizo,C4,0.682338
+Bax (x-fold),3,Eras,D4,1.6765838
+Bax (x-fold),4,Co,A5,0.8422436
+Bax (x-fold),4,Erlo,B5,-0.6559721
+Bax (x-fold),4,Crizo,C5,0.714734
+Bax (x-fold),4,Eras,D5,1.0922301
+Bax (x-fold),5,Co,A6,0.8668632
+Bax (x-fold),5,Erlo,B6,3.1472898
+Bax (x-fold),5,Crizo,C6,0.944894
+Bax (x-fold),5,Eras,D6,2.0561409
+Bax (x-fold),6,Co,A7,1.5310614
+Bax (x-fold),6,Erlo,B7,1.1787018
+Bax (x-fold),6,Crizo,C7,1.025344
+Bax (x-fold),6,Eras,D7,2.0423793
+Bax (x-fold),7,Erlo,B8,1.2719931
+Bax (x-fold),7,Crizo,C8,1.143283
+Bax (x-fold),7,Eras,D8,1.996579
+Bax (x-fold),8,Erlo,B9,0.611243
+Bax (x-fold),8,Crizo,C9,1.340678
+Bax (x-fold),9,Erlo,B10,-0.9069329
+Bax (x-fold),9,Crizo,C10,1.628345
+Bax (x-fold),10,Erlo,B11,4.4292799
+Bax (x-fold),10,Crizo,C11,2.052843
+Bax (x-fold),11,Erlo,B12,1.493115
+Bax (x-fold),11,Crizo,C12,2.17244789
+Casp3 (x-fold),1,Co,A2,0.3774877
+Casp3 (x-fold),1,Erlo,B2,0.2313949
+Casp3 (x-fold),1,Crizo,C2,0.4224295
+Casp3 (x-fold),1,Eras,D2,0.5595551
+Casp3 (x-fold),2,Co,A3,0.5815457
+Casp3 (x-fold),2,Erlo,B3,0.1456438
+Casp3 (x-fold),2,Crizo,C3,1.7403638
+Casp3 (x-fold),2,Eras,D3,1.6136098
+Casp3 (x-fold),3,Co,A4,1.6867185
+Casp3 (x-fold),3,Erlo,B4,1.8219529
+Casp3 (x-fold),3,Crizo,C4,1.1603546
+Casp3 (x-fold),3,Eras,D4,1.2490235
+Casp3 (x-fold),4,Co,A5,0.7673093
+Casp3 (x-fold),4,Erlo,B5,0.6610422
+Casp3 (x-fold),4,Crizo,C5,0.8664185
+Casp3 (x-fold),4,Eras,D5,0.9310664
+Casp3 (x-fold),5,Co,A6,0.8036232
+Casp3 (x-fold),5,Erlo,B6,1.1137803
+Casp3 (x-fold),5,Crizo,C6,1.2862297
+Casp3 (x-fold),5,Eras,D6,1.4555472
+Casp3 (x-fold),6,Co,A7,1.7833156
+Casp3 (x-fold),6,Erlo,B7,0.7347609
+Casp3 (x-fold),6,Crizo,C7,0.8870765
+Casp3 (x-fold),6,Eras,D7,1.4480593
+Casp3 (x-fold),7,Erlo,B8,0.7155
+Casp3 (x-fold),7,Crizo,C8,1.0338455
+Casp3 (x-fold),7,Eras,D8,1.4231386
+Casp3 (x-fold),8,Erlo,B9,2.6134832
+Casp3 (x-fold),8,Crizo,C9,1.0851467
+Casp3 (x-fold),9,Erlo,B10,0.4695568
+Casp3 (x-fold),9,Crizo,C10,0.5607072
+Casp3 (x-fold),10,Erlo,B11,2.8123192
+Casp3 (x-fold),10,Crizo,C11,1.8077586
+Casp3 (x-fold),11,Erlo,B12,-1.3094341
+Casp3 (x-fold),11,Crizo,C12,1.4696694
+Casp7 (x-fold),1,Co,A2,0.5463046
+Casp7 (x-fold),1,Erlo,B2,1.2511065
+Casp7 (x-fold),1,Crizo,C2,0.3192605
+Casp7 (x-fold),1,Eras,D2,0.1315071
+Casp7 (x-fold),2,Co,A3,0.6950249
+Casp7 (x-fold),2,Erlo,B3,0.1110155
+Casp7 (x-fold),2,Crizo,C3,1.3975704
+Casp7 (x-fold),2,Eras,D3,1.043122
+Casp7 (x-fold),3,Co,A4,1.5004898
+Casp7 (x-fold),3,Erlo,B4,0.4929499
+Casp7 (x-fold),3,Crizo,C4,0.9230174
+Casp7 (x-fold),3,Eras,D4,0.7278041
+Casp7 (x-fold),4,Co,A5,0.8304119
+Casp7 (x-fold),4,Erlo,B5,0.6522681
+Casp7 (x-fold),4,Crizo,C5,0.6825242
+Casp7 (x-fold),4,Eras,D5,0.4528142
+Casp7 (x-fold),5,Co,A6,0.8568779
+Casp7 (x-fold),5,Erlo,B6,1.755214
+Casp7 (x-fold),5,Crizo,C6,1.0260061
+Casp7 (x-fold),5,Eras,D6,0.9064192
+Casp7 (x-fold),6,Co,A7,1.570891
+Casp7 (x-fold),6,Erlo,B7,1.1843235
+Casp7 (x-fold),6,Crizo,C7,0.6994262
+Casp7 (x-fold),6,Eras,D7,0.8999432
+Casp7 (x-fold),7,Erlo,B8,1.211378
+Casp7 (x-fold),7,Crizo,C8,0.81951
+Casp7 (x-fold),7,Eras,D8,0.8783901
+Casp7 (x-fold),8,Erlo,B9,1.0197605
+Casp7 (x-fold),8,Crizo,C9,0.8614836
+Casp7 (x-fold),9,Erlo,B10,0.5794894
+Casp7 (x-fold),9,Crizo,C10,0.4323968
+Casp7 (x-fold),10,Erlo,B11,2.1269912
+Casp7 (x-fold),10,Crizo,C11,1.4527115
+Casp7 (x-fold),11,Erlo,B12,1.2755034
+Casp7 (x-fold),11,Crizo,C12,1.1760932
+Ripk3 (x-fold),1,Co,A2,0.6412641
+Ripk3 (x-fold),1,Erlo,B2,1.1782723
+Ripk3 (x-fold),1,Crizo,C2,0.3882833
+Ripk3 (x-fold),1,Eras,D2,2.3418938
+Ripk3 (x-fold),2,Co,A3,0.7588569
+Ripk3 (x-fold),2,Erlo,B3,0.2937189
+Ripk3 (x-fold),2,Crizo,C3,1.6762647
+Ripk3 (x-fold),2,Eras,D3,2.1521793
+Ripk3 (x-fold),3,Co,A4,1.3957361
+Ripk3 (x-fold),3,Erlo,B4,0.5900473
+Ripk3 (x-fold),3,Crizo,C4,1.1094374
+Ripk3 (x-fold),3,Eras,D4,1.2849767
+Ripk3 (x-fold),4,Co,A5,0.8659071
+Ripk3 (x-fold),4,Erlo,B5,0.7136563
+Ripk3 (x-fold),4,Crizo,C5,0.8221817
+Ripk3 (x-fold),4,Eras,D5,0.9413075
+Ripk3 (x-fold),5,Co,A6,0.8868337
+Ripk3 (x-fold),5,Erlo,B6,1.5693902
+Ripk3 (x-fold),5,Crizo,C6,1.2324517
+Ripk3 (x-fold),5,Eras,D6,0.8363859
+Ripk3 (x-fold),6,Co,A7,1.4514022
+Ripk3 (x-fold),6,Erlo,B7,1.1264579
+Ripk3 (x-fold),6,Crizo,C7,0.8423702
+Ripk3 (x-fold),6,Eras,D7,0.3938831
+Ripk3 (x-fold),7,Erlo,B8,1.1474485
+Ripk3 (x-fold),7,Crizo,C8,0.9858036
+Ripk3 (x-fold),7,Eras,D8,1.0793737
+Ripk3 (x-fold),8,Erlo,B9,0.9987797
+Ripk3 (x-fold),8,Crizo,C9,1.0359388
+Ripk3 (x-fold),9,Erlo,B10,0.6571901
+Ripk3 (x-fold),9,Crizo,C10,0.5234184
+Ripk3 (x-fold),10,Erlo,B11,1.857838
+Ripk3 (x-fold),10,Crizo,C11,1.7421277
+Ripk3 (x-fold),11,Erlo,B12,1.1972009
+Ripk3 (x-fold),11,Crizo,C12,1.4117224
+Mlkl (x-fold),1,Co,A2,0.8628363
+Mlkl (x-fold),1,Erlo,B2,1.0026039
+Mlkl (x-fold),1,Crizo,C2,0.7646302
+Mlkl (x-fold),1,Eras,D2,0.9521919
+Mlkl (x-fold),2,Co,A3,0.9077982
+Mlkl (x-fold),2,Erlo,B3,0.6291258
+Mlkl (x-fold),2,Crizo,C3,1.3037852
+Mlkl (x-fold),2,Eras,D3,1.5219513
+Mlkl (x-fold),3,Co,A4,1.1513109
+Mlkl (x-fold),3,Erlo,B4,0.7542422
+Mlkl (x-fold),3,Crizo,C4,1.0665087
+Mlkl (x-fold),3,Eras,D4,1.3248776
+Mlkl (x-fold),4,Co,A5,0.9487292
+Mlkl (x-fold),4,Erlo,B5,0.8064326
+Mlkl (x-fold),4,Crizo,C5,0.9462621
+Mlkl (x-fold),4,Eras,D5,1.1530089
+Mlkl (x-fold),5,Co,A6,0.9567305
+Mlkl (x-fold),5,Erlo,B6,1.1677425
+Mlkl (x-fold),5,Crizo,C6,1.1180031
+Mlkl (x-fold),5,Eras,D6,1.436512
+Mlkl (x-fold),6,Co,A7,1.172595
+Mlkl (x-fold),6,Erlo,B7,0.9807267
+Mlkl (x-fold),6,Crizo,C7,0.9547131
+Mlkl (x-fold),6,Eras,D7,1.4324645
+Mlkl (x-fold),7,Erlo,B8,0.9895893
+Mlkl (x-fold),7,Crizo,C8,1.014755
+Mlkl (x-fold),7,Eras,D8,1.4189938
+Mlkl (x-fold),8,Erlo,B9,0.9268181
+Mlkl (x-fold),8,Crizo,C9,1.0357418
+Mlkl (x-fold),9,Erlo,B10,0.7825914
+Mlkl (x-fold),9,Crizo,C10,0.8211984
+Mlkl (x-fold),10,Erlo,B11,1.2895316
+Mlkl (x-fold),10,Crizo,C11,1.3313558
+Mlkl (x-fold),11,Erlo,B12,1.0105959
+Mlkl (x-fold),11,Crizo,C12,1.1930466
