@@ -12,6 +12,10 @@
 
 Balzer MS, Doke T, Yang Y-W, Aldridge DL, Hu H, Mai H, Mukhi D, Ma Z, Shrestha R, Palmer MB, Hunter CA, Susztak K. "Single-cell analysis highlights differences in druggable pathways underlying adaptive or fibrotic kidney regeneration". *Nature Communications* 13, 4018 (2022). DOI: [10.1038/s41467-022-31772-9](https://doi.org/10.1038/s41467-022-31772-9). Europe PMC: [PMC9276703](https://europepmc.org/article/PMC/PMC9276703).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `41467_2022_31772_MOESM17_ESM.xlsx` is listed in the article as "Supplementary Dataset 14" and described in the additional-file description (MOESM3) as "Primary mouse renal tubular epithelial cell culture". It has 17 sheets. Three (`LDH (% lysed)`, `Cytotox (x-fold)`, `Viability (%)`) hold six replicates for each of `Co`, `Vehicle`, erlotinib and crizotinib doses, and 12 for erastin. Fourteen gene sheets (`Slc7a11`, `Acsl4`, `Hmox1`, `Gpx4`, `Nlrp3`, `Gsdmd`, `Il18`, `Il1b`, `Bak`, `Bax`, `Casp3`, `Casp7`, `Ripk3`, `Mlkl`, each "(x-fold)") hold four columns: `Co` (6 values), `Erlo` (11), `Crizo` (11), `Eras` (7). `<name>.csv` transcribes all 742 cells (`transcribe.py`).
@@ -210,7 +214,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Acknowledgements). "Work in the Susztak lab is supported by the NIH DK076077, DK087635 and DK105821. M.S.B. is supported by a German Research Foundation (Deutsche Forschungsgemeinschaft, DFG) grant (BA 6205/2-1). We thank the University of Pennsylvania Diabetes Research Center (DRC) for the use of the next generation sequencing Core (P30-DK19525)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
